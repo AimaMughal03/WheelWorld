@@ -1,0 +1,120 @@
+.container{
+    height: 380px;
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    border: 2px solid white;
+    border-radius: 25px;
+    margin-top: 80px;
+    padding-top:40px ;
+    gap: 60px;
+    box-shadow: 
+    0 0 5px rgba(255, 0, 0, 0.6),
+    0 0 10px rgba(255, 0, 0, 0.6),
+    0 0 20px rgba(255, 0, 0, 0.6),
+    0 0 30px rgba(255, 0, 0, 0.6);
+}
+
+
+
+.carImage img{
+    width: 350px;
+    border-radius: 25px;
+    box-shadow: 
+    0 0 2px #fff,
+    0 0 5px rgba(255, 0, 0, 0.6),
+    0 0 10px rgba(255, 0, 0, 0.6),
+    0 0 20px rgba(255, 0, 0, 0.6),
+    0 0 30px rgba(255, 0, 0, 0.6); 
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+}
+
+.carImage img:hover{
+    transform: scale(1.05);
+
+}
+
+.details{
+
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.details h1{
+    text-shadow:
+    0 0 2px #fff,
+    0 0 5px #ff1a1a,
+    0 0 10px #ff1a1a,
+    0 0 20px #ff1a1a,
+    0 0 40px #ff1a1a;
+}
+
+.details b{
+    text-shadow:
+    0 0 2px #fff,
+    0 0 5px #ff1a1a,
+    0 0 10px #ff1a1a,
+    0 0 20px #ff1a1a,
+    0 0 40px #ff1a1a;
+}
+
+.pros_cons{
+    height: 250px;
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    justify-self: center;   
+    gap: 60px;
+    border: 2px solid white;
+    border-radius: 25px;
+    margin-top: 80px;
+    padding-top:40px ;
+    padding-left: 50px;
+    box-shadow: 
+    0 0 5px rgba(255, 0, 0, 0.6),
+    0 0 10px rgba(255, 0, 0, 0.6),
+    0 0 20px rgba(255, 0, 0, 0.6),
+    0 0 30px rgba(255, 0, 0, 0.6);
+
+}
+
+
+
+.pros ul li{
+    list-style-type: none;
+    margin-top: 8px;
+
+}
+
+._cons{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    text-shadow:
+    0 0 2px #fff,
+    0 0 5px #ff1a1a,
+    0 0 10px #ff1a1a,
+    0 0 20px #ff1a1a,
+    0 0 40px #ff1a1a;
+}
+
+
+._pros{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    text-shadow:
+    0 0 2px #fff,
+    0 0 5px #ff1a1a,
+    0 0 10px #ff1a1a,
+    0 0 20px #ff1a1a,
+    0 0 40px #ff1a1a;
+}
+
+.cons ul li{
+    list-style-type: none;
+    margin-top: 8px;
+}
